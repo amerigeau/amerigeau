@@ -29,4 +29,4 @@ TypeScript, Next.js, React, Node.js, Prisma, Auth.js, Stripe, Vitest, Playwright
 - Site: [arnaud-merigeau.fr](https://arnaud-merigeau.fr)
 - LinkedIn: [arnaudmerigeau](https://www.linkedin.com/in/arnaudmerigeau/)
 - Email: [contact@arnaud-merigeau.fr](mailto:contact@arnaud-merigeau.fr)
-- 30-minute call: [Calendly](https://calendly.com/latoutfrancais/amerigeau)
+- 30-minute call: [Book a call](https://rdv.arnaud-merigeau.fr/visio)
